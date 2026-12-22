@@ -1,5 +1,5 @@
 {
-  "title": "AV",
+  "title": "PORTFOLIO",
   "nav": {
     "home": "Home",
     "education": "Education",
@@ -54,11 +54,17 @@
     "liveDemo": "Live Demo",
     "photoAlt": "Screenshot of {{title}} project",
     "items": {
+      "journeyControl":{
+        "description": "Development of a platform that allows users to create, organize, and track their learning journeys through goals and progress milestones."
+      },
+      "chrometa":{
+        "description": "Development of a command-line interface (CLI) tool for extracting dominant colors from an image, in order to generate color palettes for design and web development projects."
+      },
       "portfolio": {
         "description": "My portfolio website showcasing my skills and projects."
       },
       "nero": {
-        "description": "A simple application powered by an artificial intelligence model."
+        "description": "Design of a web application that integrates an artificial intelligence model to provide a conversational interface and leverage the capabilities of a language model."
       },
       "deviceFlow": {
         "description": "An application for managing IT equipment."
@@ -93,7 +99,7 @@
       "name": "Name",
       "email": "Email",
       "message": "Message",
-      "send": "Send"
+      "btnText": "Send"
     },
     "status": {
       "success": "Message sent successfully!",

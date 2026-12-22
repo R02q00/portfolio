@@ -23,7 +23,7 @@ function Skills() {
         {
             categories: t("skills.categories.backend"),
             icon: <FaServer className="text-info" />,
-            list: ["Node.js", "Express", "Django"]
+            list: ["Node.js(Express.js / Nest.js)", "FastAPI", "Django"]
         },
         {
             categories: t("skills.categories.database"),
@@ -33,7 +33,7 @@ function Skills() {
         {
             categories: t("skills.categories.tools"),
             icon: <FaTools className="text-warning" />,
-            list: ["Git & GitHub", "Docker", "Vercel/Netlify"]
+            list: ["Git & GitHub", "Docker", "CI/CD","Vercel/Netlify"]
         },
         {
             categories: t("skills.categories.design"),
@@ -66,7 +66,7 @@ function Skills() {
         <div>
             <h2 className="text-2xl md:text-3xl font-bold mb-6 text-center">{t("skills.title")}</h2>
 
-            <div className="grid md:grid-cols-3 gap-6 mb-4">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-4">
                 {skillsData.map((category, index) => (
                     <div
                         key={index}

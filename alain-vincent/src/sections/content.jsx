@@ -12,17 +12,17 @@ export default function Content() {
     ]
     return (
         <>
-            <section id="home" className="min-h-screen pt-10 flex items-center justify-center">
+            <section id="home" className="min-h-screen flex items-center justify-center">
                 <Home />
             </section>
             {
                 content.map((value, i) => (
-                    <section key={i} id={`${value.id}`} className="pt-20 px-3 md:mx-auto">
+                    <section key={i} id={`${value.id}`} className="lg:mx-auto px-6 pt-20">
                         {value.element}
                     </section>
                 ))
             }
-            <section id="contact" className="pt-20 pb-5 px-3 md:mx-auto">
+            <section id="contact" className="mx-auto pt-20 pb-5 px-6">
                 <Contact />
             </section>
         </>
