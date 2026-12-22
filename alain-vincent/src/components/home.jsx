@@ -8,6 +8,7 @@ function Home() {
         <section className="flex items-center justify-center px-4 sm:px-6 lg:px-8">
             <div className="max-w-6xl mx-auto grid md:grid-cols-2 justify-between items-center">
 
+                {/* Left side*/}
                 <div className="space-y-4 mb-8 md:mb-0">
                     <h1 className="text-4xl sm:text-3xl md:text-4xl font-medium text-center md:text-left">
                         {t("hero.greeting")}<span className="text-indigo-600">Alain Vincent</span>
@@ -52,6 +53,7 @@ function Home() {
                     </div>
                 </div>
 
+                {/* Right side*/}
                 <div className="flex justify-center md:justify-end">
                     <div className="relative">
                         <img
@@ -59,7 +61,7 @@ function Home() {
                             alt={t("hero.profileAlt")}
                             className="move-top max-w-xs object-cover rounded-2xl"
                         />
-                        <div className="absolute -z-10 w-[320px] h-full bg-indigo-100 rounded-2xl top-3 left-3 lg:top-4 lg:left-4"></div>
+                        <div className="absolute -z-10 w-[320px] h-full bg-indigo-100 rounded-2xl top-3 left-3 lg:top-4 lg:left-4"/>
                     </div>
                 </div>
 

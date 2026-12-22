@@ -73,7 +73,7 @@ const Contact = () => {
 
         return (
             <button
-                className={`border px-4 py-2 w-full md:w-[50%] font-bold rounded-md transition-colors duration-300 ${variants[variant]}`}
+                className={`border py-4 w-full md:w-[50%] font-bold rounded-md transition-colors duration-300 ${variants[variant]}`}
                 type="submit"
                 disabled={isSubmitting}
             >
@@ -84,10 +84,10 @@ const Contact = () => {
 
     return (
         <>
-            <h1 className="text-2xl md:text-3xl text-center font-bold mb-4">
+            <h1 className="text-2xl md:text-3xl text-center font-bold mb-6">
                 {t("contact.title")}
             </h1>
-            <p className="text-lg mb-4">
+            <p className="text-lg mb-8">
                 {t("contact.subtitle")}
             </p>
             <div className="grid w-full md:w-[800px] md:grid-cols-2 gap-3 mt-2">
@@ -103,7 +103,7 @@ const Contact = () => {
                         <span className="text-right md:text-left font-medium">alainvincent.razafimandimby@gmail.com</span>
                     </div>
 
-                    <div className="grid">
+                    <div className="grid mb-8">
                         <span className="text-lg text-indigo-700 font-bold">{t("contact.social")}</span>
                         <div className="flex gap-4 pt-2">
                             <a
@@ -177,7 +177,7 @@ const Contact = () => {
                     </div>
                     <div className="mt-4 flex">
                         <Button variant="indigo" >
-                            {t("contact.form.send")}
+                            {t("contact.form.btnText")}
                         </Button>
                     </div>
                 </form>

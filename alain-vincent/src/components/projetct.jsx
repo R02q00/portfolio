@@ -4,11 +4,20 @@ import d_home from '../images/device-flow-home.png'
 import s_home from '../images/securite-web1.png'
 import n_login from '../images/nero-login.png'
 import w_switch from '../images/webcam_switch.png'
+import jc_landingpage from '../images/jc.png'
+import chrometa from '../images/chrometa.png'
 import { useTranslation } from 'react-i18next';
 
 const Project = () => {
     const {t} = useTranslation();
     const projectList = [
+        {
+            photo:[jc_landingpage],
+            title: "Journey Control",
+            desc: t("projects.items.journeyControl.description"),
+            stack: ["React.js", "Nest.js", "PostgreSQL", "Tailwind CSS"],
+            link: "",
+        },
         {
             photo: [p_home],
             title: "Portfolio",
@@ -27,7 +36,7 @@ const Project = () => {
             photo: [d_home],
             title: "Device-Flow",
             desc: t("projects.items.deviceFlow.description"),
-            stack: ["React.js", "PostgreSQL", "Node.js", "JWT", "Tailwind CSS"],
+            stack: ["React.js", "PostgreSQL", "Node.js", "Tailwind CSS"],
             link: "https://github.com/R02q00/device-flow.git"
         },
         {
@@ -36,6 +45,13 @@ const Project = () => {
             desc: t("projects.items.webSecurity.description"),
             stack: ["Nginx", "OpenSSL"],
             link: "https://github.com/R02q00/securite-web.git"
+        },
+        {
+            photo: [chrometa],
+            title: "Chrometa",
+            desc: t("projects.items.chrometa.description"),
+            stack: ["Python"],
+            link: "https://github.com/R02q00/chrometa.git"
         },
         {
             photo: [w_switch],
@@ -53,12 +69,12 @@ const Project = () => {
                 {projectList.map((project, index) => (
                     <div
                         key={index}
-                        className="card bg-base-100 p-3 shadow-lg hover:shadow-xl transition-all duration-300 border border-base-200 hover:border-primary/20"
+                        className="max-w-xl card bg-base-100 p-3 shadow-lg hover:shadow-xl transition-all duration-300 border border-base-200 hover:border-primary/20"
                     >
 
                         <div className='overflow-hidden'>
                             {project.photo.map((img, index) => (
-                                <img key={index} src={img} alt={`photo ${index + 1}`} className="h-full sm:max-w-sm rounded-lg object-contain" />
+                                <img key={index} src={img} alt={`photo ${index + 1}`} className="h-full rounded-lg object-contain" />
                             ))}
                         </div>
 
@@ -90,6 +106,7 @@ const Project = () => {
                                         <FaGithub /> Code
                                     </a>
                                 )}
+                                {/*
                                 {project.demo && (
                                     <a
                                         href={project.demo}
@@ -100,6 +117,7 @@ const Project = () => {
                                         <FaExternalLinkAlt /> Live Demo
                                     </a>
                                 )}
+                                */}
                             </div>
                         </div>
                     </div>

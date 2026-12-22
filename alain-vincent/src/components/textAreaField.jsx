@@ -7,7 +7,7 @@ const TextAreaField = ({ id, name, label, value, onChange, error }) => {
     const handleBlur = () => setIsFocused(false);
 
     const labelClasses = `
-        absolute left-3 px-1 text-lg text-gray-400 z-10 transition-all duration-200
+        absolute left-3 px-1 text-lg font-bold text-gray-400 z-10 transition-all duration-200
         ${isFocused || value
             ? 'top-0 text-md text-indigo-500 bg-base-100 transform -translate-y-1/2'
             : 'top-1/2 transform -translate-y-1/2'
